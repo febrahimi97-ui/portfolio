@@ -290,6 +290,8 @@ html[lang="en"] .job { direction: ltr; }
 }
 
 .story { display: flex; flex-direction: column; }
+.scroll-image { display: contents; }
+.scroll-image > source { display: none; }
 .architecture { background: var(--yellow); color: var(--ink); position: relative; overflow: clip; }
 .architecture-inner {
   position: relative;
