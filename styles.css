@@ -151,6 +151,11 @@ a:focus-visible, button:focus-visible { outline: 3px solid var(--focus-ring); ou
 .sketch { position: absolute; overflow: hidden; border: 1px solid #171717; }
 .sketch img { position: absolute; max-width: none; }
 .kashan img { width: 126.35%; height: 116.27%; left: -11.42%; top: -7.45%; }
+@media (min-width: 761px) {
+  /* Match the original scale after trimming the pixels outside the frame. */
+  .kashan img { width: 101.08%; height: 101.15%; left: -.36%; top: -.47%; }
+  .kashan-loading .yazd { display: none; }
+}
 /* The desktop sketch keeps the original scale after cropping to 7.5–46.25%. */
 .yazd img { width: 45.47%; height: 116.4%; left: -1.65%; top: -7.68%; }
 .kashan {
