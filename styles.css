@@ -278,6 +278,7 @@ html[lang="en"] .job { direction: ltr; }
 .experience-flight { position: absolute; left: -215px; bottom: 24px; width: 245px; pointer-events: none; z-index: -1; }
 .experience-trail { max-width: none; }
 .paper-plane { width: 110px; position: absolute; top: -40px; left: 70px; }
+.paper-plane, .product-plane { height: auto; }
 .plane-pending { opacity: 0; }
 .plane-arriving { animation: plane-arrival 1.05s cubic-bezier(.2,.75,.25,1) both; }
 @keyframes plane-arrival {
