@@ -1,20 +1,23 @@
 @font-face {
   font-family: "Yekan Bakh";
-  src: url("assets/yekan-bakh-regular.ttf") format("truetype");
+  src: url("assets/yekan-bakh-regular.woff2") format("woff2"),
+    url("assets/yekan-bakh-regular.ttf") format("truetype");
   font-style: normal;
   font-weight: 400;
   font-display: swap;
 }
 @font-face {
   font-family: "Yekan Bakh";
-  src: url("assets/yekan-bakh-medium.ttf") format("truetype");
+  src: url("assets/yekan-bakh-medium.woff2") format("woff2"),
+    url("assets/yekan-bakh-medium.ttf") format("truetype");
   font-style: normal;
   font-weight: 500;
   font-display: swap;
 }
 @font-face {
   font-family: "Yekan Bakh";
-  src: url("assets/yekan-bakh-bold.ttf") format("truetype");
+  src: url("assets/yekan-bakh-bold.woff2") format("woff2"),
+    url("assets/yekan-bakh-bold.ttf") format("truetype");
   font-style: normal;
   font-weight: 700;
   font-display: swap;
