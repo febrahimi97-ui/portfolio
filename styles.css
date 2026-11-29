@@ -148,7 +148,8 @@ a:focus-visible, button:focus-visible { outline: 3px solid var(--focus-ring); ou
 .sketch { position: absolute; overflow: hidden; border: 1px solid #171717; }
 .sketch img { position: absolute; max-width: none; }
 .kashan img { width: 126.35%; height: 116.27%; left: -11.42%; top: -7.45%; }
-.yazd img { width: 117.35%; height: 116.4%; left: -10.45%; top: -7.68%; }
+/* The desktop sketch uses the left 46.25% of the original image. */
+.yazd img { width: 54.27%; height: 116.4%; left: -10.45%; top: -7.68%; }
 .kashan {
   left: -3.45%;
   top: 9%;

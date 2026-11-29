@@ -6,7 +6,7 @@
   <meta name="theme-color" content="#ffffff">
   <meta name="description" content="فاطمه ابراهیمی، طراح محصول و تجربه کاربری. از معماری تا طراحی محصولات دیجیتال.">
   <title>فاطمه ابراهیمی | طراح محصول</title>
-  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="styles.css?v=desktop-images">
   <script src="main.js" defer></script>
 </head>
 <body id="top">
@@ -35,20 +35,28 @@
       </div>
       <section class="hero" aria-labelledby="intro-title" data-node-id="18:235">
         <div class="hero-art" aria-hidden="true">
-          <div class="sketch kashan">
+          <picture class="sketch kashan">
+            <source type="image/avif" srcset="assets/kashan-640.avif 640w, assets/kashan-1200.avif 1200w"
+              sizes="(max-width: 760px) 505px, (max-width: 1440px) 44vw, 632px">
             <img src="assets/kashan-640.webp" srcset="assets/kashan-640.webp 640w, assets/kashan-1200.webp 1200w"
-              sizes="(max-width: 760px) 450px, (max-width: 1440px) 44vw, 632px" alt="" decoding="async">
-          </div>
+              sizes="(max-width: 760px) 505px, (max-width: 1440px) 44vw, 632px" alt="" decoding="async">
+          </picture>
           <picture class="sketch yazd">
-            <source media="(min-width: 761px)" srcset="assets/yazd-640.webp 640w, assets/yazd-1200.webp 1200w"
-              sizes="(max-width: 1440px) 41vw, 592px">
-            <img src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" alt="" decoding="async" fetchpriority="low">
+            <source media="(min-width: 761px)" type="image/avif" srcset="assets/yazd-crop-296.avif 296w, assets/yazd-crop-555.avif 555w"
+              sizes="(max-width: 1440px) 19vw, 274px">
+            <source media="(min-width: 761px)" srcset="assets/yazd-crop-296.webp 296w, assets/yazd-crop-555.webp 555w"
+              sizes="(max-width: 1440px) 19vw, 274px">
+            <img src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" alt="" decoding="async">
           </picture>
           <div class="portrait" data-node-id="21:535">
             <div class="portrait-image">
-              <img class="portrait-photo" src="assets/portrait-400.webp" srcset="assets/portrait-400.webp 400w, assets/portrait-800.webp 800w"
-                sizes="(max-width: 380px) 78vw, (max-width: 760px) 300px, (max-width: 1440px) 22vw, 314px"
-                alt="" fetchpriority="high">
+              <picture>
+                <source type="image/avif" srcset="assets/portrait-400.avif 400w, assets/portrait-800.avif 800w"
+                  sizes="(max-width: 380px) 74vw, (max-width: 760px) 285px, (max-width: 1440px) clamp(214px, 20.7vw, 298px), 298px">
+                <img class="portrait-photo" src="assets/portrait-400.webp" srcset="assets/portrait-400.webp 400w, assets/portrait-800.webp 800w"
+                  sizes="(max-width: 380px) 74vw, (max-width: 760px) 285px, (max-width: 1440px) clamp(214px, 20.7vw, 298px), 298px"
+                  alt="" fetchpriority="high">
+              </picture>
               <img class="portrait-trace" src="assets/portrait-trace.svg" alt="">
               <img class="portrait-trace-small" src="assets/portrait-trace-small.svg" alt="">
             </div>
@@ -106,7 +114,7 @@
             <img class="leaf-portrait" src="assets/leaf-portrait-480.webp"
               srcset="assets/leaf-portrait-480.webp 480w, assets/leaf-portrait-960.webp 960w"
               sizes="auto, (max-width: 488px) 90vw, (max-width: 760px) 396px, (max-width: 1120px) 54vw, 600px"
-              width="1035" height="1520" alt="" loading="lazy" decoding="async">
+              width="1035" height="1520" alt="" loading="lazy" decoding="async" fetchpriority="low">
           </div>
           <div class="pixels" aria-hidden="true">
             <i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i>
@@ -132,7 +140,7 @@
           </article>
           <img class="studio" src="assets/studio-480.webp" srcset="assets/studio-480.webp 480w, assets/studio-960.webp 960w"
             sizes="auto, (max-width: 450px) 100vw, (max-width: 760px) 450px, (max-width: 1160px) 44vw, 488px"
-            width="1086" height="1448" alt="" loading="lazy" decoding="async">
+            width="1086" height="1448" alt="" loading="lazy" decoding="async" fetchpriority="low">
           <article class="education-card education-courses" data-node-id="32:65">
             <h2 data-en="Courses and certificates">دوره‌ها و گواهی‌ها</h2>
             <ul>
